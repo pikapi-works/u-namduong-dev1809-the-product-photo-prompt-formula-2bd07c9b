@@ -12,6 +12,13 @@ under the 120 cap including the example. Deterministic text.
 """
 import os
 
+# Revision pass: every slot now carries a default in brackets, so a
+# seller who changes nothing still gets a studio shot, and a seller
+# who changes one slot knows exactly what they traded. The example
+# mirrors the template slot for slot — same angle, same lens, same
+# ratio — because a formula whose example wanders teaches nothing.
+# Negatives kept explicit: invented label text is the classic AI
+# product-photo failure, so the template forbids it by name.
 ENTRY = (
     "FORMULA: \"Studio product photo of [PRODUCT: material, colour, "
     "finish], shape and label exactly as reference, [ANGLE: 45-degree "
